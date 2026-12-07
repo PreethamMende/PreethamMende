@@ -34,4 +34,4 @@ My research focuses on **Systems for Machine Learning (MLSys), Real-Time Inferen
 
 ### 📫 Connect
 * **Email:** `shashi.preetham2022@vitstudent.ac.in`
-* **LinkedIn:** [https://linkedin.com]([https://linkedin.com](https://www.linkedin.com/in/shashi-preetham-mende-370409252/))
+* **LinkedIn:** [Linkedin Profile](https://www.linkedin.com/in/shashi-preetham-mende-370409252/)
